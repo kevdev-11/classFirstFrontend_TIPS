@@ -1,0 +1,60 @@
+Base de entendimiento. 05-10-2023
+
+COMPILADO VS INTERPRETADO (INTERPRETE):
+
+/// COMPILADO ////
+
+Un lenguaje compilado (C#, C++, etc) es un tipo de lenguaje de programacion, 
+El cúal se ejecuta en un formato complejo, pero que es comprensible para la máquina que lo ejecuta (PC),
+Esto significa:
+
+    - La máquina lo entenderá de forma más "nativa".
+    - Se le llaman lenguajes de menor nivel.
+    - El input (entrada) es: tú codigo fuente, el output (salida) es directamente el código binario que comprende la máquina (PC).
+
+1*VENTAJAS:
+
+    -- Rapidez de compilar el código y la máquina lo entienda y procese en sus Hardwares.
+    -- Son más útiles al momento de crear un programa de Software que sea complejo o muy desafiante: Navegador, Sistema Operativo, Kernel, etc. (Mejor rendimiento al final de su ejecución)
+
+2*DESVENTAJAS:
+
+    -- Las modificaciones del código, si es que se debe marcar una actualización importante o si se debe depurar el mismo, es complejo.
+    -- Dependen de el kernel o base de BIOS del equipo, es decir si el código es desarrollado en Windows, no podrá ejecutarse en Linux.
+    -- Tiempos más tardios al momento de ejecutar el código necesario para el desarrollo del Software.
+
+//// INTERPRETE ////
+
+Son una colección de lenguajes basados en otros lenguajes (creados por esos lenguajes de programación iniciales y en base a ellos), estos tienen las siguientes características:
+
+    - El lenguaje "interprete" se encarga de ejecutar línea a línea del código fuente del interpretado para que la máquina lo entienda.
+    - Son mejor para poder ejecutar "tareas", algo sencillo pero que requiere una lógica precisa para ejecutar ese código y se desarrolle correctamente la tarea o tareas.
+
+1*VENTAJAS:
+
+    --- Se ejecutan más rápido que los compilados / ejecución directa.
+    --- Adoptaron los conceptos modulares para la realización de una o varias tareas.
+    --- Al estar basados en crear tareas (script) y su desarollo, se pueden simplificar los códigos (clean code/DRY).
+    --- Se pueden depurar más facilmente.
+    --- Se pueden portar o trasladar a otros sistemas operativos.
+
+2*DESVENTAJAS:
+
+    --- Rendimiento, al ser interpretados requieren más procesos por la ejecución del interprete en cada línea de código.
+    --- Puede que a mayor manipulación, más errores pueden aparecer, pero son más faciles de depurar que los compilados.
+
+//////////////MIXTOS/////////////////////
+
+La magia de estos es que poseen un programa que se conoce cómo: bytecode.
+El bytecode, permite es ser un intermediario de compilación.
+En el caso de 2 lenguajes conocidos pero diferentes:
+
+    Python ---> Interpretado
+    Java ---> Compilado
+
+Ambos pueden ejecutarse en diferentes entornos dónde se pueda ejecutar este bytecode.
+Por tanto al ser lenguajes que pueden poseer un VM (virtual machine), pueden compilar en otra máquina el tipo de lenguaje natural por defecto de ellos mencionado arriba.
+
+El resultado es que se crea un archivo con el código ya manipulado en la VM del lenguaje, ejemplo: JVM (Java virtual machine). Y entonces este una vez lo convierte con ayuda del bytecode a lenguaje máquina.
+
+*** La utilidad de este tipo, es que es MULTIPLATAFORMA, es decir, funcionará en cualquier SO.

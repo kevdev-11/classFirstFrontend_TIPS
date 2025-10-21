@@ -1,0 +1,120 @@
+TIPADO EN LENGUAJES DE PROGRAMACION
+
+Cuando hablamos de lenguaje estático o dinámico nos referimos a su tipado.
+
+/////CASO 1 /////////
+STRING variable = "oro"
+INT variable = 4 ---> X
+
+En este caso, no pueden cambiar debido a que no pueden existir 2 variables que se conozcan cómo "variable".
+Y conserven un valor distinto a su tipo, en este caso uno es STRING (cadena de carácteres) y el otro es INTEGER (Entero númerico)
+El resultado, es que se trata de un LENGUAJE DE TIPADO ESTÁTICO.
+
+En el caso de los estáticos sólo si tiene una "inferencia" es decir que el mismo lenguaje determine el TIPADO
+de la variable, es que se podrá crear un valor distinto dentro de esa variable
+    
+    - No se puede cambiar su tipo (string, int, float, object) pero SI su valor asociada a ese tipo únicamente.
+    
+    Ejemplo: Int variable = 6
+        const variable = 14 --> OK // se declaró nuevo valor para la variable de tipo INT y eso es válido.
+
+
+
+/////// CASO 2 //////
+let variable = 3
+let variable = "bitBoss" ---> OK
+
+Esto se debe a que el tipo de variable depende de su valor, convirtiendo este código en uno dinámico.
+Por tanto cambia "dinámicamente" la variable.
+
+No hay problemas con esto, haciendólo más versatil al momento de cambiar variables, incluso para el caso del tipo de variable
+Se puede aceptar un tipo Int por un Float por ejemplo:
+
+    int tipoVar = 4
+         tipoVar = 4.5 ---> si se modificó la variable cambió su tipo de int ----> float.
+
+>>>>>>>>>> COMPILADO es tipado ESTÁTICO & INTERPRETADO es tipado DINÁMICO <<<<<<<<<<<<<
+Por norma general, aunque no siempre es así, ya que existen las versiones mixtas (jAVA, PYTHON, R, etc)
+
+TIPADOS DE TIPO DE variables
+
+*** FUERTE ***
+
+Cuando se dice que un lenguaje es de tipado fuerte, se refiere a que posee cierta restricción asociada a su tipo de variable.
+
+Ejemplo 1: 
+
+        const numbers = 4 + "3"
+        // No dará resultado para el caso de Python, dado que arrojará un error de "incompatibilidad"
+        // Precisamente porque un tipo de variable es INT (4) y otro es un STRING ("3").
+
+        Para resolver o solucionar este problema, al Python ser un lenguaje "más dinámico" algo similar a JS.
+        Podemos indicarle al mismo lenguaje que use el tipo INT para convertir ese valor STRING ("3")
+        En un valor INT.
+
+    Ejemplo 2: 
+
+            Const numbers = 4 + INT(("3"))
+            Por consola para el caso de Python, deberiaos obtener ahora sí un valor númerico entero.
+
+            R= 7 (Tipo de variable: INT).
+
+***Débil***
+
+    Cuando se habla en cambio de un lenguaje de tipado débil, nos referimos a que puede adaptar lo que
+    se está "interpretando" por parte del lenguaje a la estructura de los datos presentes, independiente
+    de si un tipo sea "Int" y otro "STRING".
+
+    ejemplo 1: 
+
+            CONST numbers = 4 + "3".
+            Resultado en consola = 43 // Javascript por ejemplo interpreta que se intenta CONCATENAR.
+
+            Por lo que esto puede ser útil, pero a la vez hay que tener cuidado con aquello que intenta 
+            interpretar y ejecutar Javascript por ejemplo.
+    
+    ejemplo 2: 
+
+            CONST numbers = "12" - 2;
+
+            Dado que para este caso, el lenguaje no entiende que se esté concatenando, sino restando.
+            
+            NOTA: para el caso de lenguajes de tipado débil, es más posible obtener un RESULTADO sin restricciones de algún tipo.
+            Sin embargo, es importante ACLARAR cómo es que el lenguaje está procesando esa información y poder
+            entender cómo entiende ese lenguaje sus "scripts".
+
+    --------------------------------- JAVASCRIPT ----------------------------------------
+
+    Ahora si, una vez visto todo esto podemos entender el gran PROPÓSITO tras Javascript.
+
+    Es tan simple cómo la reducción de código, al crear instrucciones que se pueden repetir, y que 
+    logran un fin común. ejecutar unas tareas / procesos.
+
+    Qué facilmente pueden tener cabida en crear tareas para:
+
+        * Diversificar funciones en archivos---> Por eso se crean carpetas con archivos .js para abarcar esas funciones específicas por cada archivo.
+            Ejemp: 
+                    1- portal.js (Función de interfaz de portal).
+                    2- values.js (Función de sacar valores Forex en pantalla).
+                    3- Metric.js (Función de crear medidas específicas para cada otra función).
+        
+        * Interactuar con un SO o usuario ---> Al crear tareas (scripts) ejecutables, se pueden abordar en un Software,
+        que bien se ejecute desde la interacción del cliente (usuario), o servidor inclusive.
+
+        *Automatizar tareas repetitivas ---> al poderse guardar las tareas en los archivos, se puede traspasar o portar
+        ese código a otras instancias (entornos) al fin de utilizar un elemento (funciones), por esto siendo más dinámico.
+        Incluso fuera del código fuente, sino más bien traspasable comunitariamente.
+
+    ***SCRIPTS****
+    Entonces eso es un script, es código escrito para ejecutar una serie de INSTRUCCIONES.
+    Qué se pueden traspasar y ejecutar de forma independiente.
+
+    JAVASCRIPT existe debido a la necesidad de crear SCRIPTS que se pudieran ejecutar en el navegador web.
+
+    Esos scripts permitirian hacer animaciones, crear formularios dinámicos, ventanas emergentes, etc.
+    Un sin fin de utilidades que requieren los negocios digitales.
+
+    JAVASCRIPT ---> tipado débil --> dinámico -> Interpretado.
+
+
+                    

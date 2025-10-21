@@ -1,0 +1,85 @@
+/* *{
+    margin:0
+} */
+
+body{
+    display: grid;
+    min-block-size: 100vh;
+    margin: auto;
+    place-content: center;
+    box-sizing: content-box;
+    color: aliceblue;
+}
+
+h1{
+color: blue;
+font-size: 30px;
+text-align: center;
+}
+
+.list{
+    padding-inline: 0;
+    list-style: none;
+}
+
+.list li {
+    padding: 1rem;
+    background: darkblue;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.5rem 1rem -0.25rem black;
+}
+
+.scroller{
+    max-width: 600px;
+    border: 1px solid red;
+    /* overflow: hidden; */
+}
+
+.scroll-inner{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    /* padding-block: 1rem; */
+}
+
+.scroller[data-animated="true"]{
+    overflow: hidden;
+
+    mask: linear-gradient(90deg, transparent, black 20%, black 80%, transparent);
+} 
+
+.scroller[data-animated="true"] .scroll-inner{
+    width: max-content;
+    flex-wrap: nowrap;
+    animation: scroll var(--speed-atr, 20s) var(--direction-atr, forwards) linear infinite;
+}
+
+.scroller[data-direction="right"]{
+    --direction-atr: reverse;
+}
+
+.scroller[data-direction="left"]{
+    --direction-atr: forwards;
+}
+
+.scroller[data-speed="slow"]{
+    
+    --speed-atr:60s;
+}
+
+.scroller[data-speed="medium"]{
+    
+    --speed-atr:30s;
+}
+
+.scroller[data-speed="fast"]{
+    
+    --speed-atr:10s;
+}
+
+@keyframes scroll {
+    to{
+        transform: translate(calc(-50% - 0.5rem));
+        /* transform: translate(-100%); */
+    }
+}
